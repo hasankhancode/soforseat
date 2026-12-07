@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 320" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070D19" />
+      <stop offset="55%" stop-color="#0F1D32" />
+      <stop offset="100%" stop-color="#13293D" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#FEF3C7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0F1D32" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="beamGrad" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0B0F19" />
+    </linearGradient>
+    <linearGradient id="busBody" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#9F1239" />
+      <stop offset="55%" stop-color="#BE123C" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+    <linearGradient id="riverGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2238" />
+      <stop offset="100%" stop-color="#071526" />
+    </linearGradient>
+  </defs>
+
+  <!-- Night Sky -->
+  <rect width="1600" height="320" fill="url(#skyGrad)" />
+
+  <!-- Subtle Stars -->
+  <g fill="#E2E8F0" opacity="0.55">
+    <circle cx="140" cy="46" r="1.2" />
+    <circle cx="290" cy="78" r="1" />
+    <circle cx="420" cy="34" r="1.4" />
+    <circle cx="560" cy="64" r="1" />
+    <circle cx="690" cy="28" r="1.3" />
+    <circle cx="810" cy="82" r="1" />
+    <circle cx="1040" cy="40" r="1.2" />
+    <circle cx="1180" cy="72" r="1" />
+    <circle cx="1320" cy="30" r="1.5" />
+    <circle cx="1470" cy="62" r="1.1" />
+    <circle cx="1540" cy="38" r="1.2" />
+  </g>
+
+  <!-- Moon & Glow -->
+  <circle cx="920" cy="72" r="110" fill="url(#moonGlow)" />
+  <circle cx="920" cy="72" r="22" fill="#FEF9C3" opacity="0.95" />
+
+  <!-- Distant Hills & Bridge Silhouette -->
+  <path d="M0 198 Q220 155 460 190 T960 185 T1600 176 L1600 225 L0 225 Z" fill="#0B1F2E" />
+  <rect x="0" y="210" width="1600" height="28" fill="url(#riverGrad)" opacity="0.85" />
+
+  <!-- Distant Suspension Bridge (Padma-inspired silhouette) -->
+  <g stroke="#1E3A5F" stroke-width="2" fill="none" opacity="0.75">
+    <line x1="980" y1="204" x2="1480" y2="204" stroke-width="3" />
+    <line x1="1060" y1="158" x2="1060" y2="210" stroke-width="3.5" />
+    <line x1="1220" y1="152" x2="1220" y2="210" stroke-width="3.5" />
+    <line x1="1380" y1="158" x2="1380" y2="210" stroke-width="3.5" />
+    <path d="M980 204 Q1020 165 1060 158 Q1140 198 1220 152 Q1300 198 1380 158 Q1430 168 1480 204" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5" />
+  </g>
+  <g fill="#FDE68A" opacity="0.65">
+    <circle cx="1020" cy="201" r="1.6" />
+    <circle cx="1095" cy="201" r="1.6" />
+    <circle cx="1175" cy="201" r="1.6" />
+    <circle cx="1265" cy="201" r="1.6" />
+    <circle cx="1345" cy="201" r="1.6" />
+    <circle cx="1425" cy="201" r="1.6" />
+  </g>
+
+  <!-- Lush Emerald Bengal Treeline -->
+  <path d="M0 222 Q35 178 75 212 Q115 162 165 205 Q210 172 255 210 Q310 168 360 212 Q420 178 470 216 Q540 182 600 218 Q680 186 740 220 Q820 178 880 216 Q950 184 1020 220 Q1100 185 1170 218 Q1250 175 1330 216 Q1410 176 1490 214 Q1545 182 1600 212 L1600 250 L0 250 Z" fill="#062E22" />
+  <path d="M0 232 Q60 198 120 226 Q190 192 260 228 Q350 202 430 232 Q520 196 610 230 Q710 204 800 232 Q900 198 1000 230 Q1120 200 1240 232 Q1370 196 1480 228 Q1545 204 1600 226 L1600 255 L0 255 Z" fill="#064E3B" opacity="0.7" />
+
+  <!-- Highway & Markings -->
+  <rect x="0" y="246" width="1600" height="74" fill="url(#roadGrad)" />
+  <line x1="0" y1="246" x2="1600" y2="246" stroke="#334155" stroke-width="2" />
+  <g stroke="#64748B" stroke-width="3" stroke-dasharray="34 26" opacity="0.45">
+    <line x1="0" y1="284" x2="1600" y2="284" />
+  </g>
+
+  <!-- Headlight Beam -->
+  <polygon points="242,248 560,224 560,290 242,262" fill="url(#beamGrad)" />
+
+  <!-- Sleek Intercity Crimson Coach Bus (Left Side) -->
+  <g transform="translate(36, 152)">
+    <!-- Shadow under bus -->
+    <ellipse cx="105" cy="126" rx="108" ry="8" fill="#020617" opacity="0.7" />
+    <!-- Bus Body -->
+    <path d="M12 18 Q12 4 30 4 L182 4 Q202 4 208 26 L216 88 Q218 108 202 112 L14 112 Q4 112 4 98 L8 30 Z" fill="url(#busBody)" />
+    <!-- Pearl White Roof & Accent Stripe -->
+    <path d="M18 10 Q24 4 36 4 L178 4 Q192 4 198 14 L22 14 Z" fill="#F8FAFC" opacity="0.92" />
+    <path d="M8 72 L212 72 L213 80 L6 80 Z" fill="#F8FAFC" opacity="0.9" />
+    <!-- Panoramic Windshield & Side Windows -->
+    <path d="M150 18 L196 18 Q203 20 206 34 L208 58 L150 58 Z" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+    <rect x="20" y="20" width="122" height="36" rx="4" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+    <line x1="50" y1="20" x2="50" y2="56" stroke="#1E293B" stroke-width="2" />
+    <line x1="80" y1="20" x2="80" y2="56" stroke="#1E293B" stroke-width="2" />
+    <line x1="110" y1="20" x2="110" y2="56" stroke="#1E293B" stroke-width="2" />
+    <!-- Headlights -->
+    <ellipse cx="206" cy="94" rx="7" ry="4" fill="#FEF08A" />
+    <!-- Side Mirror -->
+    <path d="M196 24 L216 20 L216 42 L208 42" fill="none" stroke="#E2E8F0" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Wheels -->
+    <g>
+      <circle cx="52" cy="112" r="15" fill="#0F172A" stroke="#334155" stroke-width="2" />
+      <circle cx="52" cy="112" r="7" fill="#94A3B8" />
+      <circle cx="164" cy="112" r="15" fill="#0F172A" stroke="#334155" stroke-width="2" />
+      <circle cx="164" cy="112" r="7" fill="#94A3B8" />
+    </g>
+  </g>
+</svg>
